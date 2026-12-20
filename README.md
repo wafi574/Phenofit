@@ -8,7 +8,12 @@ I built Phenofit to replace the separate apps I used for workout logging and rec
 
 > **The source code is private.** This page shows what the app does. Recruiters and reviewers can ask for access at wafi.als@student.mahidol.edu.
 
-<!-- Screenshots: add images to assets/ and list them here -->
+<p align="center">
+  <img src="assets/workout.png" width="200" alt="Logging a workout with supersets and warm-up sets">
+  <img src="assets/add-meal.png" width="200" alt="Adding a meal by description, photo or barcode">
+  <img src="assets/food.png" width="200" alt="Daily calorie and macro totals">
+  <img src="assets/muscle-map.png" width="200" alt="Weekly muscle map of working sets">
+</p>
 
 ## Features
 
@@ -24,7 +29,7 @@ I built Phenofit to replace the separate apps I used for workout logging and rec
 - Running level from your predicted 5K time, and hard runs recognised as time trials.
 
 ### Food and body goals
-- AI food logging: describe a meal, or say "Log food in Phenofit" to Siri, and the app estimates calories and macros, then corrects items whose calories don't match their macros.
+- AI food logging: describe or photograph a meal, scan a barcode, or say "Log food in Phenofit" to Siri, and the app estimates calories and macros, then corrects items whose calories don't match their macros.
 - A calorie target that adjusts each week from your logged food and weight in Apple Health.
 - A projected date for reaching your body-fat goal, with a range, plus progress photos and an AI physique review.
 
