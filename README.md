@@ -14,6 +14,11 @@ I built Phenofit to replace the separate apps I used for workout logging and rec
   <img src="assets/food.png" width="200" alt="Daily calorie and macro totals">
   <img src="assets/muscle-map.png" width="200" alt="Weekly muscle map of working sets">
 </p>
+<p align="center">
+  <img src="assets/home.png" width="200" alt="Home screen with weekly streak, injury check-in and next workout">
+  <img src="assets/workout-summary.png" width="260" alt="Finished workout with time, volume, sets and a gym photo">
+  <img src="assets/body.png" width="200" alt="Bodyweight trend against the weekly goal">
+</p>
 
 ## Features
 
